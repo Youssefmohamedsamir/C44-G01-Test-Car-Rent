@@ -1,10 +1,19 @@
-﻿namespace Test_Project
+﻿using Test_Project.Classes;
+
+namespace Test_Project
 {
     internal class Program
     {
         static void Main(string[] args)
         {
-            Console.WriteLine("Hello, World!");
+            try
+            {
+              CarRentalApp app = new CarRentalApp();
+            }
+            catch (Exception ex)
+            {
+
+            }
         }
     }
 }
